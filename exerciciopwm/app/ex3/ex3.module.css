@@ -1,0 +1,10 @@
+.paragrafo p{
+    font-family: Arial;
+    text-decoration: underline;
+}
+
+.links a{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-decoration: none;
+}
